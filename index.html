@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020"><meta name="description" content="Explore 20 programming languages and execution environments, from high-level runtimes to machine code.">
+  <title>Language Speed Atlas — 20 languages, one comparison</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">λ</span> SPEED<span class="muted">ATLAS</span></a><span class="top-note">A field guide to execution performance</span><a class="github" href="https://github.com/tanushgargjanuary-bot/Comparing-programming-language-speeds" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></header>
+<main>
+  <section class="hero">
+    <div class="eyebrow"><span class="pulse"></span> PERFORMANCE EXPLORER <span class="divider">/</span> 20 LANGUAGES & RUNTIMES</div>
+    <h1>How close can code<br>get to <em>the metal?</em></h1>
+    <p class="intro">Explore the performance landscape—from expressive, managed languages to native code and the instructions a CPU executes.</p>
+    <div class="hero-stats"><div><strong>20</strong><span>LANGUAGES / TARGETS</span></div><div><strong>5</strong><span>PERFORMANCE TIERS</span></div><div><strong>0</strong><span>FAKE BENCHMARK SCORES</span></div></div>
+  </section>
+  <section class="notice"><span class="notice-icon">i</span><p><strong>Read this before comparing.</strong> There is no universal language-speed ranking. Results depend on workload, compiler, runtime, libraries, hardware and developer skill. The tiers below are qualitative tendencies—not benchmark results. Some entries are execution targets or specialized environments, not general-purpose languages.</p></section>
+  <section class="section-head"><div><div class="eyebrow">01 / THE LANDSCAPE</div><h2>20 ways to execute code</h2></div><div class="controls"><input id="search" type="search" placeholder="Search language…" aria-label="Search languages"><select id="filter" aria-label="Filter by category"><option value="all">All categories</option><option value="high">High-level</option><option value="managed">Managed / VM</option><option value="native">Native compiled</option><option value="low">Low-level / target</option><option value="special">Specialized</option></select></div></section>
+  <section class="legend"><span><i class="dot high"></i> HIGH-LEVEL</span><span><i class="dot managed"></i> MANAGED / VM</span><span><i class="dot native"></i> NATIVE COMPILED</span><span><i class="dot low"></i> LOW-LEVEL</span><span><i class="dot special"></i> SPECIALIZED</span></section>
+  <section id="language-grid" class="language-grid" aria-live="polite"></section>
+  <div id="empty" class="empty" hidden>No matching entries. Try another search or category.</div>
+  <section class="deep-dive">
+    <div class="eyebrow">02 / WHAT ACTUALLY MATTERS</div><h2>Language is only one variable.</h2>
+    <div class="factor-grid">
+      <article><span>01</span><h3>Compiler & runtime</h3><p>Optimization level, JIT warm-up, garbage collection and runtime implementation can change results dramatically.</p></article>
+      <article><span>02</span><h3>Algorithm & data</h3><p>A better algorithm usually beats a language switch. Data layout and memory access often dominate CPU time.</p></article>
+      <article><span>03</span><h3>Hardware & workload</h3><p>Cache size, memory bandwidth, vector units, core count and I/O can shift which implementation wins.</p></article>
+    </div>
+  </section>
+  <section class="myth">
+    <div class="eyebrow">03 / IMPORTANT DISTINCTION</div><h2>Lower-level ≠ automatically faster.</h2>
+    <p>Assembly gives direct access to instructions, but a modern optimizing compiler can generate machine code that matches—or beats—hand-written assembly. GPUs and ASICs can outperform CPUs on suitable workloads because they change the hardware execution model, not because their programming language is inherently faster.</p>
+  </section>
+  <footer><a class="brand" href="#"><span class="brand-mark">λ</span> SPEED<span class="muted">ATLAS</span></a><span>Educational overview · Not a benchmark leaderboard</span><a href="https://github.com/tanushgargjanuary-bot/Comparing-programming-language-speeds">Source on GitHub ↗</a></footer>
+</main><script src="app.js"></script></body></html>
