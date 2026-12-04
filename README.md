@@ -2,6 +2,12 @@
 
 A responsive, dependency-free educational webpage comparing 20 programming languages, runtimes and execution targets—from high-level languages to machine code.
 
+## 🌐 View the website
+
+**[Open Language Speed Atlas](https://tanushgargjanuary-bot.github.io/Comparing-programming-language-speeds/)**
+
+The site is published with GitHub Pages. Every push to `main` automatically deploys the latest version.
+
 ## Run locally
 
 Open `index.html` in a browser. No build step, package manager or server is required.
