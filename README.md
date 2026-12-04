@@ -4,9 +4,9 @@ A responsive, dependency-free educational webpage comparing 20 programming langu
 
 ## 🌐 View the website
 
-**[Open Language Speed Atlas](https://tanushgargjanuary-bot.github.io/Comparing-programming-language-speeds/)**
+**[Open the webpage in your browser](https://htmlpreview.github.io/?https://github.com/tanushgargjanuary-bot/Comparing-programming-language-speeds/blob/main/index.html)**
 
-The site is published with GitHub Pages. Every push to `main` automatically deploys the latest version.
+GitHub Pages deployment is also configured through GitHub Actions. Once the first deployment completes, the permanent Pages address is: [Language Speed Atlas](https://tanushgargjanuary-bot.github.io/Comparing-programming-language-speeds/). Every push to `main` triggers a fresh deployment.
 
 ## Run locally
 
